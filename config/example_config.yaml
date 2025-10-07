@@ -1,0 +1,11 @@
+metric_sources:
+  - name: example
+    endpoint: http://localhost:9000/metric
+policy:
+  min_instances: 1
+  max_instances: 10
+  target_utilization: 0.6
+poll_interval_seconds: 15
+adapter:
+  type: noop
+  initial: 2

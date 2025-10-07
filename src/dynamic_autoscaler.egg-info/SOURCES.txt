@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+setup.cfg
+src/dynamic_autoscaler.egg-info/PKG-INFO
+src/dynamic_autoscaler.egg-info/SOURCES.txt
+src/dynamic_autoscaler.egg-info/dependency_links.txt
+src/dynamic_autoscaler.egg-info/top_level.txt
+tests/test_decision.py
